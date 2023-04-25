@@ -2,6 +2,8 @@
 
 På Hovedforløb har jeg lært SQL såsom at oprette en database og tables.
 
+USE master: privilegier
+
 <img src="https://user-images.githubusercontent.com/111510486/234200678-5d8dac3c-15fd-417d-805d-b63442c4fa48.png" width="600" height="750">
 
 Foreign Key: Kolonne som referer til PK i anden tabel, opnår integritet og konsistens
