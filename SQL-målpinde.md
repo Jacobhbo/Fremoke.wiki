@@ -1,4 +1,4 @@
-# Min fremlæggelse
+# Velkommen til SQL målpinde!
 
 På Hovedforløb har jeg lært SQL såsom at oprette en database og tables.
 
